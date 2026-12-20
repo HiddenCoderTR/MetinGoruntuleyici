@@ -1835,7 +1835,7 @@ dependencies = [
 
 [[package]]
 name = "metin-goruntuleyici"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "eframe",
  "encoding_rs",
